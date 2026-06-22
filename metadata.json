@@ -1,0 +1,6 @@
+{
+  "name": "ZenX Portfolio",
+  "description": "Premium personal portfolio for ZenX, a Computer Science student and multi-disciplinary creative professional from Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
